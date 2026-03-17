@@ -1,11 +1,11 @@
-# 📦 Sistema de Gestión de Envíos Postales — TP4
+# Sistema de Gestión de Envíos Postales — TP4
 
 > Trabajo Práctico N°4 — Algoritmos y Estructuras de Datos (2024)  
 > Carrera: Ingeniería en Sistemas  
 
 ---
 
-## 📋 Descripción
+## Descripción
 
 Sistema de gestión de envíos postales desarrollado en Python como parte del TP4 de la materia **Algoritmos y Estructuras de Datos**. El programa permite administrar registros de envíos almacenados en un **archivo binario**, generado a partir de un archivo CSV de entrada con 100.000 registros. Incluye funcionalidades de búsqueda, estadísticas y ordenamiento.
 
@@ -13,7 +13,7 @@ Este trabajo es la versión 4.0 de un sistema incremental que fue evolucionando 
 
 ---
 
-## 🗂️ Estructura del proyecto
+## Estructura del proyecto
 
 ```
 📁 tp4-aed/
@@ -28,7 +28,7 @@ Este trabajo es la versión 4.0 de un sistema incremental que fue evolucionando 
 
 ---
 
-## ⚙️ Funcionalidades del menú
+## Funcionalidades del menú
 
 | Opción | Descripción |
 |--------|-------------|
@@ -44,7 +44,7 @@ Este trabajo es la versión 4.0 de un sistema incremental que fue evolucionando 
 
 ---
 
-## 🧱 Clase `Envio`
+## Clase `Envio`
 
 Cada registro almacenado en el archivo binario es un objeto de la clase `Envio`, con los siguientes atributos:
 
@@ -56,7 +56,7 @@ Cada registro almacenado en el archivo binario es un objeto de la clase `Envio`,
 
 ---
 
-## 🌎 Detección de país por código postal
+## Detección de país por código postal
 
 La función `pais()` en `utilidades.py` determina el país de destino analizando el formato del código postal:
 
@@ -72,7 +72,7 @@ La función `pais()` en `utilidades.py` determina el país de destino analizando
 
 ---
 
-## 💰 Cálculo de importes
+## Cálculo de importes
 
 Los precios base según tipo de envío son:
 
@@ -90,7 +90,7 @@ Se aplican recargos según el país de destino y un **10% de descuento** si la f
 
 ---
 
-## 🔃 Algoritmo de ordenamiento: Shell Sort
+## Algoritmo de ordenamiento: Shell Sort
 
 La opción 8 genera un arreglo con los envíos cuyo importe supera el promedio (potencialmente ~50.000 registros sobre los 100.000 del CSV) y los ordena por código postal usando **Shell Sort**, implementado en `algoritmos.py`. Se eligió este algoritmo por su mejor rendimiento frente a métodos simples como burbuja o inserción cuando se trabaja con grandes volúmenes de datos.
 
@@ -98,7 +98,7 @@ La opción 8 genera un arreglo con los envíos cuyo importe supera el promedio (
 
 ---
 
-## 📌 Notas
+## Notas
 
 - El archivo `envios_bin.dat` no está incluido en el repositorio ya que se genera localmente al ejecutar la opción 1 del menú.
 - Al elegir la opción 1 con un archivo binario ya existente, el programa solicita confirmación antes de sobreescribirlo.
@@ -106,6 +106,6 @@ La opción 8 genera un arreglo con los envíos cuyo importe supera el promedio (
 
 ---
 
-## 👨‍💻 Autor
+## Autor
 
 Desarrollado como trabajo práctico de la materia **Algoritmos y Estructuras de Datos** — 1° año de Ingeniería en Sistemas (2024).
